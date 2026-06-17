@@ -145,3 +145,7 @@ vite.config.ts.timestamp-*
 # ara-from-context output
 ara/
 .sdd/
+
+# Python
+__pycache__/
+*.pyc
