@@ -11,7 +11,7 @@
 
 Takes the full trail a DARE research run deposits in `context/` — the final experiment-execution report, the iteration history, the produced figures — and compiles it into an **ARA** (Agent-Native Research Artifact): a machine-executable four-layer knowledge package. **No LaTeX, no narrative paper.** ARA deliberately rejects storytelling ("an agent needs execution-precision, not persuasion"); the output is a logic arc that closes structurally, not prose that persuades a human reader.
 
-> 🧭 **Part of the [De-Anthropocentric Research Engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine).** This is the terminal "write-up" stage of DARE — it consumes what the research↔experiment-execution loop left in `context/` and emits an ARA. Shipped as its own repo first; it can later be adopted as a tenth package in the DARE flat body. To use it as intended — with the spec-driven orchestrator and the upstream research packages feeding `context/` — clone the [main repository](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) rather than this repo alone.
+> 🧭 **Part of the [De-Anthropocentric Research Engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine).** This is the terminal "write-up" stage of DARE — it consumes what the research↔experiment-execution loop left in `context/` and emits an ARA. Shipped as its own repo first, it is now integrated as the tenth package in the DARE flat body (since v3.2.0). To use it as intended — with the spec-driven orchestrator and the upstream research packages feeding `context/` — clone the [main repository](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) rather than this repo alone.
 
 ---
 
